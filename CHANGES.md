@@ -1,7 +1,15 @@
 # STLSoft - CHANGES <!-- omit in toc -->
 
 
-## 1.12.0-alpha1 - 10th November 2026
+## 1.12.0-alpha3 - 25th November 2026
+
+
+
+## 1.12.0-alpha2 - 20th November 2026
+
+
+
+## 1.12.0-alpha1 - 15th November 2026
 
 
 ## 1.11.8 - 10th November 2026
