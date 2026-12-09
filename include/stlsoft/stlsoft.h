@@ -435,6 +435,7 @@
 # define _STLSOFT_VER_1_11_8        0x010B08FF  /*!< Version 1.11.8 (10th November 2026) */
 # define _STLSOFT_VER_1_11_9        0x010B09FF  /*!< Version 1.11.9 (14th November 2026) */
 # define _STLSOFT_VER_1_11_10       0x010B0AFF  /*!< Version 1.11.10 (8th December 2026) */
+# define _STLSOFT_VER_1_11_11       0x010B0BFF  /*!< Version 1.11.11 (12th December 2026) */
 # define _STLSOFT_VER_1_12_0_A01    0x010C0041  /*!< Version 1.12.0-alpha1 (15th November 2026) */
 # define _STLSOFT_VER_1_12_0_A02    0x010C0042  /*!< Version 1.12.0-alpha2 (20th November 2026) */
 # define _STLSOFT_VER_1_12_0_A03    0x010C0043  /*!< Version 1.12.0-alpha3 (25th November 2026) */
